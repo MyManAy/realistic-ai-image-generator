@@ -1,0 +1,45 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node
+node_modules/
+
+# Generated/downloaded images
+ai_images_*/
+real_images_*/
+test_ai_images/
+test_ai_images_batch/
+test_real_images/
+ai_replacement_images/
+replacement_images/
+
+# Generated data & logs
+batch_requests.jsonl
+batch_image_gen_requests.jsonl
+image_prompts_log.txt
+downloaded_ids.txt
+result.txt
+current_batch_id.txt
+current_batch_image_id.txt
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude memory
+.claude/
